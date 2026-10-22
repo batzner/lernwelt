@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Meine Kreativwelt · Lernwelt</title>
+  <link rel="stylesheet" href="css/welt.css">
+  <link rel="stylesheet" href="css/brand.css">
+  <link rel="stylesheet" href="css/kreativwelt.css?v=1">
+</head>
+<body class="creative">
+<header><a class="brand-link" href="index.html">🌟 Unsere Lernwelt</a><a class="button" href="index.html">⌂ Startseite</a></header>
+<main>
+  <div class="creative-intro">
+    <div><p class="kicker">DEIN BAUPLATZ</p><h1>Meine Kreativwelt</h1><p>Baue Block für Block. Dein erstes Material ist schon im Lager!</p></div>
+    <a class="button" href="index.html">⭐ Sterne sammeln</a>
+  </div>
+  <div class="creative-wallet" aria-label="Deine Sterne">
+    <div>Verdient <strong id="earned"></strong></div><div>Ausgegeben <strong id="spent"></strong></div><div>Verfügbar <strong id="balance"></strong></div>
+  </div>
+  <section id="builder" aria-label="Baumeister">
+    <div class="build-layout">
+      <div class="build-main">
+        <div class="build-toolbar">
+          <div class="build-actions" role="group" aria-label="Werkzeug">
+            <button type="button" id="build" aria-pressed="true">🧱 Bauen</button>
+            <button type="button" id="erase" aria-pressed="false">✖ Abbauen</button>
+            <button type="button" id="pan" aria-pressed="false">✋ Schieben</button>
+          </div>
+          <div class="build-actions" role="group" aria-label="Ansicht und Verlauf">
+            <button type="button" id="undo" aria-label="Rückgängig" title="Rückgängig">↶</button>
+            <button type="button" id="redo" aria-label="Wiederholen" title="Wiederholen">↷</button>
+            <button type="button" id="grid" aria-pressed="false" title="Raster ein- oder ausblenden">▦ Raster</button>
+            <button type="button" id="zoom">＋ Zoom</button>
+            <button type="button" id="full" aria-pressed="false">⛶ Groß</button>
+          </div>
+        </div>
+        <div id="viewport" class="build-viewport">
+          <canvas id="scene" width="1152" height="480" tabindex="0" aria-label="Bauplatz: Benutze die Pfeiltasten zum Steuern. Drücke die Eingabetaste zum Bauen oder Abbauen, je nach Werkzeug." aria-describedby="tool-hint"></canvas>
+        </div>
+        <p id="tool-hint"></p>
+        <p id="build-status" role="status"></p>
+      </div>
+      <aside class="build-side" aria-label="Lager und Laden">
+        <div class="build-tabs" role="group" aria-label="Bauauswahl">
+          <button type="button" data-tab="materials" aria-pressed="true">📦 Material</button>
+          <button type="button" data-tab="objects" aria-pressed="false">🌳 Bauwerke</button>
+          <button type="button" data-tab="themes" aria-pressed="false">🏔 Landschaft</button>
+          <button type="button" data-tab="shop" aria-pressed="false">⭐ Laden</button>
+        </div>
+        <div id="build-panel"></div>
+      </aside>
+    </div>
+  </section>
+  <details class="build-help"><summary>So geht’s</summary><ul>
+    <li>Wähle Material. Tippe auf eine freie Stelle. Ziehe über den Bauplatz, um eine Reihe zu bauen.</li>
+    <li>Mit <strong>Abbauen</strong> holst du Blöcke ins Lager zurück. Ganze Bauwerke holst du mit einem Tipp zurück.</li>
+    <li>Mit <strong>Zoom</strong> triffst du Blöcke leichter. Mit <strong>Schieben</strong> ziehst du den Bauplatz hin und her.</li>
+    <li>Im Laden kannst du Baupakete einmal mit Sternen kaufen. Manche Pakete brauchen außerdem eine bestimmte Zahl an <strong>insgesamt verdienten</strong> Sternen. Für das Bauen selbst brauchst du dann keine Sterne mehr.</li>
+    <li>Eine Aufgabe gibt dir nur neue Sterne, wenn du sie zum ersten Mal schaffst oder dich verbesserst.</li>
+  </ul><p>Deine Kreativwelt bleibt in diesem Browser gespeichert. Beim Löschen der Browserdaten kann sie verloren gehen.</p></details>
+  <div class="creative-links"><a class="button" href="avatar.html">🧑 Mein Avatar</a><a class="button" href="avatar-welt.html">🏡 Bisherige Avatar-Welt</a><a class="button" href="spiele.html">🎮 Meine Spiele</a></div>
+</main>
+<script src="js/rewards.js?v=kreativ1"></script><script src="js/kreativwelt.js?v=1"></script><script src="js/privacy-notice.js"></script>
+</body>
+</html>
